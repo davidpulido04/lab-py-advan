@@ -11,6 +11,4 @@ module load anaconda/2025.06
 
 ipython  GC_content-par-solution-alumno11.ipynb
 
-
-
-
+module unload anaconda/2025.06
