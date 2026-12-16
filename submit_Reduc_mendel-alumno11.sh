@@ -10,3 +10,5 @@
 module load anaconda/2025.06
 
 ipython reduc-operation-array-par-alumno11.ipynb $1
+
+module unload anaconda/2025.06
